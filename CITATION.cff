@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or the pretrained model, please cite the paper below."
+title: "MIRAGE: Adaptive Multimodal Gating for Whole-Brain fMRI Encoding"
+type: software
+authors:
+  - given-names: Abdulkadir
+    family-names: Gokce
+  - given-names: Badr
+    family-names: AlKhamissi
+  - given-names: Martin
+    family-names: Schrimpf
+repository-code: "https://github.com/epflneuroailab/mirage"
+url: "https://mirage-brain.epfl.ch"
+license: Apache-2.0
+preferred-citation:
+  type: conference-paper
+  title: "MIRAGE: Adaptive Multimodal Gating for Whole-Brain fMRI Encoding"
+  authors:
+    - given-names: Abdulkadir
+      family-names: Gokce
+    - given-names: Badr
+      family-names: AlKhamissi
+    - given-names: Martin
+      family-names: Schrimpf
+  collection-title: "The Fortieth Annual Conference on Neural Information Processing Systems"
+  year: 2026
+  url: "https://openreview.net/forum?id=o0Kim6sdzg"
